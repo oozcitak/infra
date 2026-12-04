@@ -26,7 +26,7 @@
     "lib/**/*"
   ],
   "dependencies": {
-    "@oozcitak/util": "^11.0.0"
+    "@oozcitak/util": "^11.0.1"
   },
   "devDependencies": {
     "@types/node": "^24.7.0",
