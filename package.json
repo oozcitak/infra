@@ -1,6 +1,6 @@
 {
   "name": "@oozcitak/infra",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "keywords": [
     "infra",
     "whatwg"
@@ -26,7 +26,7 @@
     "lib/**/*"
   ],
   "dependencies": {
-    "@oozcitak/util": "^11.0.1"
+    "@oozcitak/util": "^12.0.0"
   },
   "devDependencies": {
     "@types/node": "^24.7.0",
